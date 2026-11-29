@@ -48,7 +48,7 @@ window.SonarisSite = {
   // Chrome Web Store listing for the extension (navbar + account page
   // "Install extension" buttons). Points at the store homepage until the
   // listing is live — then replace with the full item URL.
-  CHROME_WEBSTORE_URL: "https://chromewebstore.google.com/",
+  CHROME_WEBSTORE_URL: "https://chromewebstore.google.com/detail/sonaris/lomacoeidlifphgpiigollggljpobmii",
 
   // Support inbox shown as plain text in every site footer and in
   // the extension menu + sign-in page. Single source of truth for the
