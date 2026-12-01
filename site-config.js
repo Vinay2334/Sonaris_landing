@@ -38,7 +38,8 @@ window.SonarisSite = {
   // payment_id/status/email), `email` to pre-fill, and custom fields as
   // `metadata_*` (e.g. metadata_user_id). Native checkout links need no
   // SDK and no npm install.
-  DODO_CHECKOUT_BASE: "https://test.checkout.dodopayments.com/buy",
+  DODO_CHECKOUT_BASE: "https://checkout.dodopayments.com/buy",
+  // DODO_CHECKOUT_BASE: "https://test.checkout.dodopayments.com/buy",
 
   // FastAPI backend origin (must match where `uvicorn app.main:app`
   // listens). The pricing page fetches the plan catalog and the signed-in
