@@ -5,7 +5,7 @@
   <link rel="icon" type="image/png" sizes="128x128" href="icons/favicon.png?v=2" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Sonaris — Privacy Policy</title>
-  <meta name="description" content="Sonaris privacy policy: what account, usage, and payment data we collect, why, who processes it, and your rights." />
+  <meta name="description" content="Sonaris privacy policy: what account, usage, transcript history, and payment data we collect, why, who processes it, and your rights." />
   <link rel="canonical" href="https://sonaris.cc/privacy.html" />
   <meta name="robots" content="index, follow" />
   <link rel="stylesheet" href="styles.css" />
@@ -17,7 +17,7 @@
   <main class="wrap">
     <section class="hero hero-narrow">
       <h1>Privacy Policy</h1>
-      <p>Last updated: November 27, 2026. What we collect, why, and your rights.</p>
+      <p>Last updated: December 3, 2026. What we collect, why, and your rights.</p>
     </section>
 
     <section class="fineprint" aria-label="Privacy policy">
@@ -40,6 +40,18 @@
         and timestamps) — needed for quota enforcement and billing.
       </p>
       <p>
+        <strong>Transcript history.</strong> For every signed-in capture
+        session in which speech is transcribed, we save that session to
+        your account: the tab title and page URL being captioned, timed
+        transcript segments, the full transcript text, duration, and
+        start/end timestamps — plus any AI summary or translation you
+        request for it (stored with the session so we do not regenerate
+        it). History is created automatically while you are signed in;
+        sessions with no transcribed speech are never stored. Your
+        history is private to your account: it is never shared with
+        other users, sold, or used for anyone else's marketing.
+      </p>
+      <p>
         <strong>Payment linkage.</strong> Your payment processor's
         customer and subscription ids plus the current billing-period
         end date — needed to apply plans and run the self-serve
@@ -57,26 +69,38 @@
         trackers on the site.
       </p>
 
-      <h2>3. What we do with your audio</h2>
+      <h2>3. What we do with your audio and transcripts</h2>
       <p>
-        Your audio is processed in real time to produce captions and
-        is not kept afterwards: we store only the resulting usage
-        counters and session metadata described above, not your audio
-        or transcript text. Transcripts are delivered to your browser
-        for display. An optional local debug recorder exists for
-        troubleshooting and is off by default — it saves files only on
-        your own machine, never to our servers.
+        Your audio is processed in real time to produce captions; the
+        audio itself is not stored — only the resulting transcript is
+        kept, as transcript history described above. Live transcripts
+        are delivered to your browser for display and saved to your
+        account with the tab title and page URL. An optional local
+        debug recorder exists for troubleshooting and is off by
+        default — it saves files only on your own machine, never to
+        our servers.
+      </p>
+      <p>
+        AI summaries and translations are generated only when you ask:
+        clicking Summarize or Translate sends that session's saved
+        transcript to our AI provider, and the result is stored with
+        the session. We never send your transcripts anywhere else.
+        Only the original transcript is ever stored — live on-screen
+        translations are not kept.
       </p>
 
       <h2>4. Who processes your data</h2>
       <p>
         We use a small number of providers to run the Service, each
         processing only what it needs: our sign-in and database host
-        for accounts, speech-transcription providers for live
-        captioning, translation providers when translation features are
-        enabled, and our payment processor for checkout and billing. We
-        do not sell your personal data, and we do not share it for
-        anyone else's marketing.
+        (Supabase) for accounts, quota, and transcript-history storage;
+        third-party speech-transcription services for live captioning;
+        a third-party translation service when live translation is
+        enabled; a third-party AI service that receives a saved
+        transcript only when you request a summary or translation of
+        it; and our payment processor for checkout and billing. We do
+        not sell your personal data, and we do not share it for anyone
+        else's marketing.
       </p>
 
       <h2>5. Retention and security</h2>
@@ -84,21 +108,38 @@
         Account and usage data is kept while your account is active and
         for a reasonable period afterwards for billing records, fraud
         prevention, and legal compliance, then deleted or anonymized.
-        Data travels over encrypted connections, and only our backend
-        (never the extension or other users) can modify plans and
-        quotas. No system is perfectly secure, but we keep access
-        minimal and credentials server-side.
+        Transcript history is kept until you delete it: remove any
+        session any time from the extension sidebar or history menu
+        (this permanently deletes its transcript, summary, and
+        translations), or close your account to delete all of it at
+        once. There is no automatic expiry — if you want a session
+        gone, delete it. Data travels over encrypted connections;
+        history can be read and deleted only by your account, and only
+        our backend (never the extension or other users) can modify
+        plans and quotas. No system is perfectly secure, but we keep
+        access minimal and credentials server-side.
       </p>
 
       <h2>6. Your rights</h2>
       <p>
-        Write to support@sonaris.cc to access, correct, or delete your
-        personal data, or to close your account (closing deletes your
-        profile and linkage; past billing records may be retained as
-        required by law). We respond to every request by hand. You
-        also hold the rights granted by applicable law, including
-        India's Digital Personal Data Protection Act, 2023 — for
-        grievances, the same email reaches us directly.
+        You can download any history session as a text file and delete
+        any session yourself in the extension sidebar — no need to ask
+        us. For anything else, write to support@sonaris.cc to access,
+        correct, or delete your personal data, or to close your account
+        (closing deletes your profile, linkage, and transcript history;
+        past billing records may be retained as required by law). We
+        respond to every request by hand. You also hold the rights
+        granted by applicable law, including India's Digital Personal
+        Data Protection Act, 2023 — for grievances, the same email
+        reaches us directly.
+      </p>
+      <p>
+        A note on other people's data: your saved transcripts may
+        contain personal data about other speakers (names, voices
+        turned to text, things said on a call). Treat your history as
+        your responsibility — review and delete sessions that contain
+        data you should not keep, and honor deletion requests from
+        people you recorded where the law requires it.
       </p>
 
       <h2>7. Children</h2>
